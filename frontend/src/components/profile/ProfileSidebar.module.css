@@ -1,0 +1,93 @@
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.sidebarItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  font-size: 14px;
+  color: var(--color-text);
+  transition: all var(--transition);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.sidebarItem:last-child {
+  border-bottom: none;
+}
+
+.sidebarItem:hover {
+  background: var(--color-bg-page);
+}
+
+.sidebarItemActive {
+  background: var(--color-primary-light);
+  color: var(--color-text);
+  font-weight: 600;
+  border-left: 4px solid var(--color-primary);
+  padding-left: 16px;
+}
+
+.sidebarIcon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.sidebarItemActive .sidebarIcon {
+  filter: none;
+  opacity: 1;
+}
+
+.sidebarItem:not(.sidebarItemActive) .sidebarIcon {
+  filter: brightness(0) saturate(100%);
+  opacity: 0.55;
+}
+
+.layout {
+  display: flex;
+  gap: 24px;
+  padding: 32px 0 48px;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.contentTours {
+  background: var(--color-bg-page);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .sidebarItem {
+    flex: 1;
+    justify-content: center;
+    border-bottom: none;
+    border-left: 1px solid var(--color-border-light);
+    white-space: nowrap;
+  }
+
+  .sidebarItem:last-child {
+    border-left: none;
+  }
+}

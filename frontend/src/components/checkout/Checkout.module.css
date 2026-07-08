@@ -1,0 +1,313 @@
+.checkoutPage {
+  padding: 32px 0 48px;
+  background: var(--color-bg-page);
+}
+
+.checkoutGrid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+}
+
+.formCard {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+}
+
+.formTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--color-text);
+}
+
+.formTitleIcon {
+  flex-shrink: 0;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.fieldWrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldWrap:nth-child(4) {
+  grid-column: 1;
+}
+
+.formInput,
+.formSelect {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.formInput::placeholder {
+  color: var(--color-text-muted);
+}
+
+.formInput:focus,
+.formSelect:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.fieldWithIcon .formInput {
+  padding-inline-start: 16px;
+  padding-inline-end: 42px;
+}
+
+.dateField {
+  position: relative;
+}
+
+.dateInput {
+  width: 100%;
+  cursor: pointer;
+  padding-inline-end: 42px;
+}
+
+.dateInputEmpty {
+  color: transparent;
+}
+
+.dateInputEmpty::-webkit-datetime-edit,
+.dateInputEmpty::-webkit-datetime-edit-fields-wrapper,
+.dateInputEmpty::-webkit-datetime-edit-text,
+.dateInputEmpty::-webkit-datetime-edit-month-field,
+.dateInputEmpty::-webkit-datetime-edit-day-field,
+.dateInputEmpty::-webkit-datetime-edit-year-field {
+  color: transparent;
+}
+
+.dateInput::-webkit-calendar-picker-indicator {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.calendarBtn {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 12px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.fieldPlaceholder {
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 16px;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: var(--color-text-muted);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.selectBox {
+  position: relative;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+}
+
+.selectBox .formSelect {
+  border: none;
+  background: transparent;
+  appearance: none;
+  padding-inline-start: 16px;
+  padding-inline-end: 36px;
+  cursor: pointer;
+  text-align: right;
+}
+
+.selectBoxEmpty .formSelect {
+  color: transparent;
+}
+
+.selectBox .selectChevron {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 14px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.formSelect option {
+  color: var(--color-text);
+}
+
+.fieldError {
+  color: var(--color-danger);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.submitError {
+  color: var(--color-danger);
+  font-size: 13px;
+  margin-top: 16px;
+}
+
+.summaryCard {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  height: fit-content;
+  position: sticky;
+  top: calc(var(--header-height) + 16px);
+}
+
+.summaryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.summaryDuration {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 0;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.summaryTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  text-align: right;
+}
+
+.divider {
+  border: none;
+  border-top: 2px dotted var(--color-border);
+  margin: 16px 0;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.priceLabel {
+  font-size: 14px;
+  color: var(--color-text);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.priceValueWrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.priceAmount {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-price);
+  line-height: 1;
+}
+
+.currency {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  font-weight: 600;
+  transition: background var(--transition);
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+}
+
+.successPage {
+  text-align: center;
+  padding: 80px 24px;
+}
+
+.successIcon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.successText {
+  color: var(--color-text-secondary);
+  margin-bottom: 24px;
+}
+
+.homeBtn {
+  display: inline-block;
+  padding: 12px 32px;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .checkoutGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .fieldWrap:nth-child(4) {
+    grid-column: auto;
+  }
+}

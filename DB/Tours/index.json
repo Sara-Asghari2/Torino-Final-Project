@@ -1,0 +1,266 @@
+[
+  {
+    "id": "90123def-1234-5678-9012-cdef12345678",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "6",
+      "name": "Hewler"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-12T00:00:00.000Z",
+    "title": "اربیل",
+    "fleetVehicle": "airplane",
+    "price": 17500000,
+    "availableSeats": 25,
+    "capacity": 40,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/arbilTour.png"
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-abcd-ef1234567890",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "12",
+      "name": "Istanbul"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-15T00:00:00.000Z",
+    "title": "استانبول",
+    "fleetVehicle": "airplane",
+    "price": 27500000,
+    "availableSeats": 30,
+    "capacity": 50,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۵ ستاره"
+    ],
+    "image": "/images/istanbulTour.png"
+  },
+  {
+    "id": "b2c3d4e5-f678-90ab-cdef-234567890abc",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "3",
+      "name": "Madrid"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-12T00:00:00.000Z",
+    "title": "تور مادرید",
+    "fleetVehicle": "airplane",
+    "price": 34000000,
+    "availableSeats": 14,
+    "capacity": 150,
+    "insurance": false,
+    "options": [
+      "راهنمای تور",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/madridTour.png"
+  },
+  {
+    "id": "89012cde-f123-4567-8901-bcdef1234567",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "11",
+      "name": "Dubai"
+    },
+    "startDate": "2026-07-15T00:00:00.000Z",
+    "endDate": "2026-07-22T00:00:00.000Z",
+    "title": "تور دبی",
+    "fleetVehicle": "ship",
+    "price": 7500000,
+    "availableSeats": 30,
+    "capacity": 50,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/dubaiTour.png"
+  },
+  {
+    "id": "78901bcd-ef12-3456-7890-abcdef123456",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "10",
+      "name": "Kish"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-12T00:00:00.000Z",
+    "title": "تور کیش",
+    "fleetVehicle": "airplane",
+    "price": 7500000,
+    "availableSeats": 50,
+    "capacity": 80,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/kishTour.png"
+  },
+  {
+    "id": "67890abc-def1-2345-6789-0abcdef12345",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "9",
+      "name": "Italy"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-15T00:00:00.000Z",
+    "title": "تور ایتالیا",
+    "fleetVehicle": "airplane",
+    "price": 27500000,
+    "availableSeats": 20,
+    "capacity": 200,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۵ ستاره"
+    ],
+    "image": "/images/italyTour.png"
+  },
+  {
+    "id": "f67890ab-cdef-1234-5678-90abcdef1234",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "8",
+      "name": "Gilan"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-12T00:00:00.000Z",
+    "title": "تور آفرود",
+    "fleetVehicle": "airplane",
+    "price": 34000000,
+    "availableSeats": 25,
+    "capacity": 250,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/offroadTour.png"
+  },
+  {
+    "id": "e5f67890-abcd-ef12-3456-7890abcdef12",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "7",
+      "name": "Mazandaran"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-12T00:00:00.000Z",
+    "title": "تور مازندران",
+    "fleetVehicle": "airplane",
+    "price": 7500000,
+    "availableSeats": 300,
+    "capacity": 350,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/mazandaranTour.png"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "2",
+      "name": "Sananndaj"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-12T00:00:00.000Z",
+    "title": "تور کردستان",
+    "fleetVehicle": "airplane",
+    "price": 7500000,
+    "availableSeats": 25,
+    "capacity": 30,
+    "insurance": true,
+    "options": [
+      "راهنمای تور",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/kurdestanTour.png"
+  },
+  {
+    "id": "d4e5f678-90ab-cdef-1234-567890abcdef",
+    "origin": {
+      "id": "2",
+      "name": "Sananndaj"
+    },
+    "destination": {
+      "id": "6",
+      "name": "Hewler"
+    },
+    "startDate": "2026-10-14T00:00:00.000Z",
+    "endDate": "2026-10-18T00:00:00.000Z",
+    "title": "تور هولیر",
+    "fleetVehicle": "bus",
+    "price": 17500000,
+    "availableSeats": 18,
+    "capacity": 30,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۳ ستاره"
+    ],
+    "image": "/images/arbilTour.png"
+  },
+  {
+    "id": "c3d4e5f6-7890-abcd-ef12-34567890abcd",
+    "origin": {
+      "id": "1",
+      "name": "Tehran"
+    },
+    "destination": {
+      "id": "5",
+      "name": "Sulaymaniyah"
+    },
+    "startDate": "2026-10-10T00:00:00.000Z",
+    "endDate": "2026-10-12T00:00:00.000Z",
+    "title": "سلیمانیه",
+    "fleetVehicle": "airplane",
+    "price": 27500000,
+    "availableSeats": 40,
+    "capacity": 50,
+    "insurance": true,
+    "options": [
+      "نهار و صبحانه",
+      "هتل ۵ ستاره"
+    ],
+    "image": "/images/sulaymaniyahTour.png"
+  }
+]

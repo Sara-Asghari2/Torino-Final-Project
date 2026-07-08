@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bda0035f-98ac-4e8f-aab2-8c5f0d18ed30",
+    "userId": "1d0fde21-da73-433e-be7d-5921205a3b8e",
+    "amount": 12000000,
+    "type": "Purchase",
+    "orderCode": "12054902",
+    "createdAt": "2024-01-02T10:54:00.000Z"
+  },
+  {
+    "id": "9ab27156-4c62-4505-8a49-b7b2662fc390",
+    "userId": "1d0fde21-da73-433e-be7d-5921205a3b8e",
+    "amount": 12000000,
+    "type": "Purchase",
+    "orderCode": "12054902",
+    "createdAt": "2024-01-02T10:54:00.000Z"
+  },
+  {
+    "id": "c1d2e3f4-a5b6-7890-cdef-123456789abc",
+    "userId": "1d0fde21-da73-433e-be7d-5921205a3b8e",
+    "amount": 12000000,
+    "type": "Purchase",
+    "orderCode": "12054902",
+    "createdAt": "2024-01-02T10:54:00.000Z"
+  },
+  {
+    "id": "d2e3f4a5-b6c7-8901-defa-234567890bcd",
+    "userId": "1d0fde21-da73-433e-be7d-5921205a3b8e",
+    "amount": 12000000,
+    "type": "Purchase",
+    "orderCode": "12054902",
+    "createdAt": "2024-01-02T10:54:00.000Z"
+  },
+  {
+    "id": "48e07bc0-c9a8-406d-b78f-ba332d15b1c2",
+    "userId": "1d0fde21-da73-433e-be7d-5921205a3b8e",
+    "amount": 17500000,
+    "type": "Purchase",
+    "createdAt": "2026-07-08T12:53:54.546Z"
+  }
+]

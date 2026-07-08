@@ -1,0 +1,67 @@
+.transactionsPanel {
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.table thead tr {
+  background: var(--color-bg-page);
+}
+
+.table th {
+  padding: 16px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: center;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.table td {
+  padding: 20px 14px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text);
+  text-align: center;
+  border-bottom: 1px solid var(--color-border-light);
+  vertical-align: middle;
+  line-height: 1.5;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr {
+  background: var(--color-bg);
+}
+
+.empty {
+  text-align: center;
+  padding: 48px;
+  color: var(--color-text-secondary);
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .transactionsPanel {
+    overflow-x: auto;
+  }
+
+  .table {
+    min-width: 680px;
+  }
+
+  .table th,
+  .table td {
+    padding: 14px 10px;
+    font-size: 13px;
+  }
+}

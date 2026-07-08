@@ -1,0 +1,24 @@
+{
+  "id": "b2c3d4e5-f678-90ab-cdef-234567890abc",
+  "origin": {
+    "id": "1",
+    "name": "Tehran"
+  },
+  "destination": {
+    "id": "3",
+    "name": "Madrid"
+  },
+  "startDate": "2026-10-10T00:00:00.000Z",
+  "endDate": "2026-10-12T00:00:00.000Z",
+  "title": "تور مادرید",
+  "fleetVehicle": "airplane",
+  "price": 34000000,
+  "availableSeats": 14,
+  "capacity": 150,
+  "insurance": false,
+  "options": [
+    "راهنمای تور",
+    "هتل ۳ ستاره"
+  ],
+  "image": "/images/madridTour.png"
+}

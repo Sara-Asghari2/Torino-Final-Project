@@ -1,0 +1,141 @@
+.banner {
+  padding: 32px 0;
+}
+
+.bannerInner {
+  display: flex;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-height: 165px;
+}
+
+.bannerRight {
+  flex: 2;
+  background: var(--color-primary);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 40px 0;
+  color: white;
+  border-top-left-radius: var(--radius-lg);
+  border-bottom-left-radius: var(--radius-lg);
+}
+
+.bannerText {
+  text-align: right;
+  align-self: center;
+  padding-bottom: 20px;
+}
+
+.bannerText h3 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.bannerText h3 .brandGreen {
+  color: var(--color-footer-dark);
+  font-weight: 900;
+}
+
+.bannerText p {
+  font-size: 18px;
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+.bannerIllustration {
+  width: auto;
+  height: 150px;
+  object-fit: contain;
+  object-position: bottom;
+  flex-shrink: 0;
+  align-self: flex-end;
+  margin-bottom: 0;
+}
+
+.bannerLeft {
+  flex: 1;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  border-top-right-radius: var(--radius-lg);
+  border-bottom-right-radius: var(--radius-lg);
+}
+
+.phoneRow {
+  display: flex;
+  flex-direction: row;
+  direction: ltr;
+  align-items: center;
+  gap: 12px;
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.phoneNumber {
+  unicode-bidi: isolate;
+}
+
+.phoneIcon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.moreBtn {
+  padding: 12px 32px;
+  background: var(--color-primary-darker);
+  color: white;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 700;
+  transition: background var(--transition);
+}
+
+.moreBtn:hover {
+  background: var(--color-primary-dark);
+}
+
+@media (max-width: 768px) {
+  .bannerInner {
+    flex-direction: column;
+  }
+
+  .bannerRight {
+    padding: 24px;
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 16px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: var(--radius-lg);
+    border-bottom-right-radius: var(--radius-lg);
+  }
+
+  .bannerLeft {
+    border-top-right-radius: var(--radius-lg);
+    border-top-left-radius: var(--radius-lg);
+    border-bottom-right-radius: 0;
+  }
+
+  .bannerText h3 {
+    font-size: 24px;
+  }
+
+  .bannerText p {
+    font-size: 18px;
+  }
+
+  .bannerIllustration {
+    height: 140px;
+  }
+}
