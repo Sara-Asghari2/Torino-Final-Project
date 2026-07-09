@@ -3,11 +3,11 @@ import Link from "next/link";
 import styles from "./Footer.module.css";
 
 const TRUST_BADGES = [
+  { src: "/images/trust-qr.png", alt: "عضو اتحادیه کشوری کسب و کارهای مجازی" },
+  { src: "/images/trust-samandehi.png", alt: "ساماندهی" },
+  { src: "/images/trust-aira.png", alt: "دامنه نرخ بلیط شرکت‌های هواپیمایی" },
   { src: "/images/trust-caa.png", alt: "سازمان هواپیمایی کشوری" },
   { src: "/images/trust-passenger.png", alt: "حقوق مسافر" },
-  { src: "/images/trust-qr.png", alt: "کد QR" },
-  { src: "/images/trust-samandehi.png", alt: "ساماندهی" },
-  { src: "/images/trust-aira.png", alt: "دامنه نرخ بلیط" },
 ];
 
 export default function Footer() {

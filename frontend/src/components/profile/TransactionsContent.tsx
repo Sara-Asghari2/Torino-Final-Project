@@ -48,7 +48,7 @@ export default function TransactionsContent() {
     <div className="container">
       <div className={sidebarStyles.layout}>
         <ProfileSidebar />
-        <div className={sidebarStyles.content}>
+        <div className={`${sidebarStyles.content} ${sidebarStyles.contentPanel}`}>
           <div className={styles.transactionsPanel}>
             {!transactions.length ? (
               <p className={styles.empty}>تراکنشی یافت نشد.</p>
@@ -57,8 +57,8 @@ export default function TransactionsContent() {
                 <thead>
                   <tr>
                     <th>تاریخ و ساعت</th>
-                    <th>مبلغ(تومان)</th>
-                    <th>نوع تراکنش</th>
+                    <th>مبلغ (تومان)</th>
+                    <th className={styles.colType}>نوع تراکنش</th>
                     <th>شماره سفارش</th>
                   </tr>
                 </thead>
@@ -67,7 +67,9 @@ export default function TransactionsContent() {
                     <tr key={tx.id}>
                       <td>{formatTransactionDateTime(tx.createdAt)}</td>
                       <td>{formatPrice(tx.amount)}</td>
-                      <td>{getTransactionTypeLabel(tx.type)}</td>
+                      <td className={styles.colType}>
+                        {getTransactionTypeLabel(tx.type)}
+                      </td>
                       <td>{formatTransactionOrderNumber(tx.id, tx.orderCode)}</td>
                     </tr>
                   ))}

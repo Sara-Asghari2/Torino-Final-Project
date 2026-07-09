@@ -113,6 +113,33 @@
   background: var(--color-primary-hover);
 }
 
+.showMoreWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.showMoreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  background: transparent;
+  border: none;
+  color: var(--color-primary);
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity var(--transition);
+}
+
+.showMoreBtn:hover {
+  opacity: 0.75;
+}
+
+.showMoreIcon {
+  flex-shrink: 0;
+}
+
 .empty {
   text-align: center;
   padding: 48px;

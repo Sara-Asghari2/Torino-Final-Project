@@ -108,16 +108,36 @@
 
 @media (max-width: 768px) {
   .footerTop {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
     padding: 32px 0 24px;
   }
 
+  .footerBrand {
+    grid-column: 1 / -1;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-top: 8px;
+  }
+
   .footerBrandInfo {
-    align-self: center;
+    align-self: auto;
+    align-items: flex-start;
+    gap: 10px;
   }
 
   .trustBadges {
     flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    max-width: 176px;
+    margin-top: 0;
+  }
+
+  .trustBadge {
+    width: 52px;
+    height: 52px;
   }
 }

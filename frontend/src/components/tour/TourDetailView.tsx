@@ -144,57 +144,56 @@ export default function TourDetailView({ tour }: TourDetailViewProps) {
               className={styles.tourImage}
               unoptimized
             />
-            <div className={styles.tourInfo}>
+            <div className={styles.titleRow}>
               <h1>{tour.title}</h1>
               <p className={styles.duration}>
                 {getTourDuration(tour.startDate, tour.endDate)}
               </p>
-              <div className={styles.features}>
-                {FEATURES.map((feature) => (
-                  <span key={feature.label} className={styles.featureItem}>
-                    <Image
-                      src={feature.icon}
-                      alt=""
-                      width={18}
-                      height={18}
-                      className={styles.featureIcon}
-                    />
-                    {feature.label}
-                  </span>
-                ))}
-              </div>
-              <div className={styles.priceRow}>
-                <span className={styles.price}>
-                  {formatPrice(tour.price)}{" "}
-                  <span className={styles.currency}>تومان</span>
+            </div>
+            <div className={styles.features}>
+              {FEATURES.map((feature) => (
+                <span key={feature.label} className={styles.featureItem}>
+                  <Image
+                    src={feature.icon}
+                    alt=""
+                    width={18}
+                    height={18}
+                    className={styles.featureIcon}
+                  />
+                  {feature.label}
                 </span>
-                <button
-                  className={styles.reserveBtn}
-                  onClick={handleReserve}
-                  type="button"
-                >
-                  رزرو و خرید
-                </button>
-              </div>
+              ))}
             </div>
           </div>
 
           <div className={styles.specs}>
             {specs.map((spec) => (
               <div key={spec.label} className={styles.specItem}>
-                <div className={styles.specLabelRow}>
-                  <span className={styles.specLabel}>{spec.label}</span>
-                  <Image
-                    src={spec.icon}
-                    alt=""
-                    width={18}
-                    height={18}
-                    className={styles.specIconInline}
-                  />
-                </div>
+                <Image
+                  src={spec.icon}
+                  alt=""
+                  width={22}
+                  height={22}
+                  className={styles.specIcon}
+                />
+                <span className={styles.specLabel}>{spec.label}</span>
                 <div className={styles.specValue}>{spec.value}</div>
               </div>
             ))}
+          </div>
+
+          <div className={styles.priceRow}>
+            <span className={styles.price}>
+              <span className={styles.priceAmount}>{formatPrice(tour.price)}</span>
+              <span className={styles.currency}>تومان</span>
+            </span>
+            <button
+              className={styles.reserveBtn}
+              onClick={handleReserve}
+              type="button"
+            >
+              رزرو و خرید
+            </button>
           </div>
         </div>
       </div>

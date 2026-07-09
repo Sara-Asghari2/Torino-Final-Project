@@ -226,7 +226,7 @@ export function formatTransactionDateTime(dateStr: string): string {
   const month = toPersianDigits(String(jm).padStart(2, "0"));
   const day = toPersianDigits(String(jd).padStart(2, "0"));
   const year = toPersianDigits(jy);
-  return `${hours}:${minutes} - ${year}/${month}/${day}`;
+  return `${year}/${month}/${day} - ${hours}:${minutes}`;
 }
 
 export function getTransactionTypeLabel(type: string): string {
@@ -239,14 +239,14 @@ export function formatTransactionOrderNumber(
   orderCode?: string
 ): string {
   if (orderCode) {
-    return `سفارش ${toPersianDigits(orderCode)}`;
+    return toPersianDigits(orderCode);
   }
   let hash = 0;
   for (const char of id) {
     hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
   }
   const num = (hash % 90000000) + 10000000;
-  return `سفارش ${toPersianDigits(num)}`;
+  return toPersianDigits(num);
 }
 
 export function getTourCardDuration(startDate: string, endDate: string): string {

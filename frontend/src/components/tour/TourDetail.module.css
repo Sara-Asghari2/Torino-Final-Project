@@ -13,19 +13,27 @@
 .heroSection {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 32px;
+  grid-template-rows: auto auto;
+  gap: 20px 32px;
   padding: 32px;
-  align-items: center;
+  align-items: start;
 }
 
 .tourImage {
+  grid-row: 1 / 3;
+  grid-column: 1;
   width: 100%;
   height: 300px;
   object-fit: cover;
   border-radius: var(--radius-md);
 }
 
-.tourInfo h1 {
+.titleRow {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.titleRow h1 {
   font-size: 28px;
   font-weight: 700;
   margin-bottom: 8px;
@@ -34,13 +42,13 @@
 .duration {
   font-size: 15px;
   color: var(--color-text-secondary);
-  margin-bottom: 16px;
 }
 
 .features {
+  grid-column: 2;
+  grid-row: 2;
   display: flex;
   gap: 20px;
-  margin-bottom: 24px;
   flex-wrap: wrap;
 }
 
@@ -59,14 +67,64 @@
   flex-shrink: 0;
 }
 
+.specs {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  border-top: 1px solid var(--color-border-light);
+}
+
+.specItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px 12px;
+  text-align: center;
+  border-left: 1px solid var(--color-border-light);
+}
+
+.specItem:last-child {
+  border-left: none;
+}
+
+.specIcon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.specLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.specValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
 .priceRow {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+  padding: 20px 32px;
+  border-top: 1px solid var(--color-border-light);
+  direction: ltr;
 }
 
 .price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.priceAmount {
   font-size: 24px;
   font-weight: 700;
   color: var(--color-price);
@@ -87,68 +145,132 @@
   font-weight: 600;
   transition: background var(--transition);
   white-space: nowrap;
+  direction: rtl;
 }
 
 .reserveBtn:hover {
   background: var(--color-primary-hover);
 }
 
-.specs {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  border-top: 1px solid var(--color-border-light);
-}
-
-.specItem {
-  padding: 20px 12px;
-  text-align: center;
-  border-left: 1px solid var(--color-border-light);
-}
-
-.specItem:last-child {
-  border-left: none;
-}
-
-.specLabelRow {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  direction: ltr;
-  margin-bottom: 8px;
-}
-
-.specIconInline {
-  width: 18px;
-  height: 18px;
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
-.specLabel {
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--color-text-secondary);
-}
-
-.specValue {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--color-text);
-}
-
 @media (max-width: 768px) {
+  .page {
+    padding: 0 0 24px;
+    background: var(--color-bg);
+  }
+
+  .card {
+    border-radius: 0;
+    box-shadow: none;
+  }
+
   .heroSection {
     grid-template-columns: 1fr;
-    padding: 20px;
+    grid-template-rows: auto;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .tourImage {
+    grid-row: auto;
+    grid-column: 1;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    border-radius: 12px;
+  }
+
+  .titleRow {
+    grid-column: 1;
+    grid-row: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .titleRow h1 {
+    font-size: 20px;
+    margin-bottom: 0;
+    text-align: right;
+  }
+
+  .duration {
+    font-size: 13px;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .features {
+    grid-column: 1;
+    grid-row: auto;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+
+  .featureItem {
+    flex-direction: column;
+    gap: 6px;
+    font-size: 11px;
+    text-align: center;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .featureIcon {
+    width: 20px;
+    height: 20px;
   }
 
   .specs {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    border-top: none;
+    padding: 0 16px 8px;
+  }
+
+  .specItem:nth-child(-n + 3) {
+    display: none;
   }
 
   .specItem {
     border-left: none;
-    border-bottom: 1px solid var(--color-border-light);
+    padding: 12px 8px;
+    gap: 6px;
+  }
+
+  .specIcon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .specLabel {
+    font-size: 12px;
+  }
+
+  .specValue {
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .priceRow {
+    padding: 16px;
+    border-top: 1px solid var(--color-border-light);
+    position: sticky;
+    bottom: 0;
+    background: var(--color-bg);
+    z-index: 10;
+  }
+
+  .priceAmount {
+    font-size: 22px;
+  }
+
+  .currency {
+    font-size: 14px;
+  }
+
+  .reserveBtn {
+    padding: 12px 24px;
+    font-size: 15px;
+    border-radius: 10px;
   }
 }

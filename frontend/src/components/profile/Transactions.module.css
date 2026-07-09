@@ -19,7 +19,7 @@
   padding: 16px 14px;
   font-size: 14px;
   font-weight: 600;
-  color: var(--color-text);
+  color: var(--color-text-secondary);
   text-align: center;
   border-bottom: 1px solid var(--color-border-light);
 }
@@ -52,16 +52,47 @@
 
 @media (max-width: 768px) {
   .transactionsPanel {
-    overflow-x: auto;
+    border-radius: 10px;
+    overflow: hidden;
   }
 
   .table {
-    min-width: 680px;
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .colType {
+    display: none;
   }
 
   .table th,
   .table td {
-    padding: 14px 10px;
-    font-size: 13px;
+    padding: 16px 6px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .table th {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    padding: 14px 6px;
+  }
+
+  .table th:first-child,
+  .table td:first-child {
+    width: 38%;
+    padding-right: 10px;
+  }
+
+  .table th:nth-child(2),
+  .table td:nth-child(2) {
+    width: 32%;
+  }
+
+  .table th:last-child,
+  .table td:last-child {
+    width: 30%;
+    padding-left: 10px;
   }
 }

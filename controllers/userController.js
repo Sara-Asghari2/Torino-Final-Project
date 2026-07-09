@@ -63,7 +63,6 @@ exports.getUserTours = async (req, res) => {
 		for (const id of tourIds) {
 			tours.push(await Tour.getTourById(id));
 		}
-		Promise.all(tours);
 		res.json(tours);
 	} catch (err) {
 		console.error('Error in getUserTours:', err.message);

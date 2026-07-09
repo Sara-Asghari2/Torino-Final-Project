@@ -52,9 +52,20 @@
 @media (max-width: 768px) {
   .errorInner {
     flex-direction: column;
+    gap: 24px;
+    text-align: center;
   }
 
   .errorContent {
     text-align: center;
+  }
+
+  .errorIllustration {
+    max-width: 220px;
+  }
+
+  .errorContent h1 {
+    font-size: 22px;
+    margin-bottom: 16px;
   }
 }

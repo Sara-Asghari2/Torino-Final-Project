@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import type { Tour } from "@/types";
@@ -15,7 +16,11 @@ interface TourListProps {
   hasFilters?: boolean;
 }
 
+const INITIAL_COUNT = 4;
+
 export default function TourList({ tours, hasFilters = false }: TourListProps) {
+  const [showAll, setShowAll] = useState(false);
+
   if (!tours.length) {
     return (
       <section className={styles.toursSection} id="tours">
@@ -38,12 +43,14 @@ export default function TourList({ tours, hasFilters = false }: TourListProps) {
     );
   }
 
+  const visibleTours = showAll ? tours : tours.slice(0, INITIAL_COUNT);
+
   return (
     <section className={styles.toursSection} id="tours">
       <div className="container">
         <h2 className={styles.sectionTitle}>همه تورها</h2>
         <div className={styles.toursGrid}>
-          {tours.map((tour) => (
+          {visibleTours.map((tour) => (
             <article key={tour.id} className={styles.card}>
               <Link href={`/tour/${tour.id}`} className={styles.cardImageWrap}>
                 <Image
@@ -75,6 +82,24 @@ export default function TourList({ tours, hasFilters = false }: TourListProps) {
             </article>
           ))}
         </div>
+        {!showAll && tours.length > INITIAL_COUNT && (
+          <div className={styles.showMoreWrap}>
+            <button
+              className={styles.showMoreBtn}
+              onClick={() => setShowAll(true)}
+              type="button"
+            >
+              مشاهده بیشتر
+              <Image
+                src="/images/icon-chevron-down.svg"
+                alt=""
+                width={18}
+                height={18}
+                className={styles.showMoreIcon}
+              />
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );

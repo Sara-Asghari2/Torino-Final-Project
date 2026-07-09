@@ -109,33 +109,90 @@
 @media (max-width: 768px) {
   .bannerInner {
     flex-direction: column;
+    overflow: visible;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
   }
 
   .bannerRight {
-    padding: 24px;
-    flex-direction: column-reverse;
-    text-align: center;
-    gap: 16px;
-    border-top-left-radius: 0;
-    border-bottom-left-radius: var(--radius-lg);
-    border-bottom-right-radius: var(--radius-lg);
-  }
-
-  .bannerLeft {
-    border-top-right-radius: var(--radius-lg);
-    border-top-left-radius: var(--radius-lg);
-    border-bottom-right-radius: 0;
-  }
-
-  .bannerText h3 {
-    font-size: 24px;
-  }
-
-  .bannerText p {
-    font-size: 18px;
+    display: grid;
+    grid-template-columns: 42% 1fr;
+    align-items: end;
+    direction: ltr;
+    column-gap: 0;
+    padding: 0 14px 0 0;
+    min-height: 108px;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    overflow: visible;
   }
 
   .bannerIllustration {
-    height: 140px;
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    align-self: end;
+    height: 205px;
+    width: auto;
+    max-width: none;
+    margin: -44px 0 0 -72px;
+    object-fit: contain;
+    object-position: bottom left;
+  }
+
+  .bannerText {
+    grid-column: 2;
+    grid-row: 1;
+    direction: rtl;
+    text-align: right;
+    align-self: center;
+    padding: 0 4px 18px 0;
+    min-width: 0;
+  }
+
+  .bannerText h3 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+
+  .bannerText h3 .brandGreen {
+    color: var(--color-footer-dark);
+  }
+
+  .bannerText p {
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0.95;
+    white-space: nowrap;
+  }
+
+  .bannerLeft {
+    flex-direction: row;
+    justify-content: center;
+    direction: rtl;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    border: none;
+    border-top: 1px solid var(--color-border-light);
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  }
+
+  .phoneRow {
+    font-size: 22px;
+    font-weight: 800;
+  }
+
+  .phoneIcon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .moreBtn {
+    padding: 11px 22px;
+    font-size: 14px;
+    white-space: nowrap;
   }
 }

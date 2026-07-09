@@ -182,10 +182,24 @@
 @media (max-width: 768px) {
   .inner {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .content h3,
+  .content p {
+    display: none;
+  }
+
+  .content {
+    padding-inline-start: 20px;
+  }
+
+  .content h2 {
+    justify-content: flex-start;
+    margin-bottom: 8px;
   }
 
   .slider {
-    order: -1;
     align-items: center;
     justify-self: center;
     width: 100%;

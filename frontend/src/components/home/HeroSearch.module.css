@@ -184,29 +184,64 @@
   position: absolute;
   top: calc(100% + 8px);
   right: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
   background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-md);
   padding: 8px;
   z-index: 50;
-  min-width: 320px;
+  box-sizing: border-box;
 }
 
 .zamanCalendar {
-  width: 100%;
+  width: 320px;
+  max-width: 100%;
+  margin: 0 auto;
+  flex-shrink: 0;
 }
 
 @media (max-width: 768px) {
+  .heroBanner {
+    height: 150px;
+  }
+
   .searchBar {
-    flex-direction: column;
-    padding: 12px;
-    gap: 8px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0;
+    gap: 12px;
+    border: none;
+    box-shadow: none;
+    background: transparent;
   }
 
   .searchField {
-    border-bottom: 1px solid var(--color-border-light);
+    flex: 0 0 calc(50% - 6px);
+    width: calc(50% - 6px);
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    padding: 14px 16px;
+    background: var(--color-bg);
+  }
+
+  .searchField:nth-child(3) {
+    flex-basis: 100%;
     width: 100%;
+    position: relative;
+  }
+
+  .searchInput {
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    text-align: center;
+    field-sizing: content;
   }
 
   .searchField + .searchField::before {
@@ -214,8 +249,24 @@
   }
 
   .searchBtn {
+    flex: 0 0 100%;
     width: 100%;
     margin-inline-start: 0;
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .datePicker {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    min-width: unset;
+    max-width: 100%;
+    z-index: 400;
+    box-sizing: border-box;
   }
 
   .heroTitle {

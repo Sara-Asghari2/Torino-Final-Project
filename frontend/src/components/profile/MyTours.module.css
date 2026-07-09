@@ -8,81 +8,37 @@
   background: var(--color-bg);
   border: 1px solid var(--color-border-light);
   border-radius: var(--radius-md);
-  padding: 20px 24px;
+  padding: 16px 20px;
 }
 
-.cardMain {
+.cardHeader {
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  grid-template-rows: auto auto;
-  column-gap: 24px;
-  row-gap: 10px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--color-border-light);
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  column-gap: 12px;
+  margin-bottom: 12px;
+  direction: ltr;
 }
 
 .titleRow {
-  grid-column: 1;
-  grid-row: 1;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  justify-self: start;
-}
-
-.routeLine {
-  grid-column: 1;
-  grid-row: 2;
-  justify-self: start;
-  margin: 0;
-  font-size: 13px;
-  color: var(--color-text-secondary);
-  line-height: 1.5;
+  justify-self: end;
+  direction: rtl;
 }
 
 .fleetRow {
-  grid-column: 2;
-  grid-row: 1;
-  justify-self: center;
-  align-self: start;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-}
-
-.returnLine {
-  grid-column: 2;
-  grid-row: 2;
   justify-self: center;
-  margin: 0;
-  font-size: 13px;
-  color: var(--color-text-secondary);
-  white-space: nowrap;
-  line-height: 1.5;
-  text-align: center;
-}
-
-.cardFooter {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 32px;
-  padding-top: 16px;
-  font-size: 13px;
-}
-
-.paidAmount {
-  margin: 0;
-  font-size: 13px;
-  white-space: nowrap;
+  direction: rtl;
 }
 
 .badge {
-  grid-column: 3;
-  grid-row: 1;
-  justify-self: end;
-  align-self: start;
-  padding: 5px 14px;
+  justify-self: start;
+  padding: 4px 12px;
   border-radius: var(--radius-pill);
   font-size: 12px;
   font-weight: 500;
@@ -100,15 +56,15 @@
 }
 
 .tourName {
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--color-text);
   white-space: nowrap;
 }
 
 .fleet {
-  font-size: 15px;
-  font-weight: 700;
+  font-size: 13px;
+  font-weight: 600;
   color: var(--color-text);
   white-space: nowrap;
 }
@@ -118,20 +74,18 @@
   object-fit: contain;
 }
 
-.tourNumberLabel,
-.tourNumberSep {
-  font-weight: 400;
+.routeLine,
+.returnLine {
+  margin: 0 0 8px;
+  font-size: 13px;
   color: var(--color-text-secondary);
+  line-height: 1.6;
 }
 
-.tourNumberSep {
-  color: var(--color-text-muted);
-}
-
-.tourNumber {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+.returnLine {
+  margin-bottom: 0;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border-light);
 }
 
 .routeCities,
@@ -146,20 +100,44 @@
   color: var(--color-text-secondary);
 }
 
-.tourNumberValue {
-  color: var(--color-text);
-  font-weight: 600;
+.cardFooter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  direction: ltr;
+  padding-top: 14px;
+  gap: 12px;
 }
 
-.paidLabel,
-.currency {
+.footerCol {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  direction: rtl;
+  font-size: 13px;
+}
+
+.footerCol:last-child {
+  border-left: 1px solid var(--color-border-light);
+  padding-left: 12px;
+}
+
+.tourNumberLabel,
+.paidLabel {
   font-weight: 400;
   color: var(--color-text-secondary);
+  font-size: 12px;
 }
 
+.tourNumberValue,
 .paidValue {
   font-weight: 600;
   color: var(--color-text);
+  font-size: 13px;
+}
+
+.currency {
+  font-weight: 400;
+  color: var(--color-text-secondary);
 }
 
 .empty {
@@ -172,34 +150,107 @@
   font-size: 15px;
 }
 
-@media (max-width: 768px) {
-  .cardMain {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
+@media (min-width: 769px) {
+  .tourCard {
+    padding: 20px 24px;
   }
 
-  .titleRow,
+  .cardHeader {
+    column-gap: 24px;
+    margin-bottom: 14px;
+  }
+
+  .tourName,
+  .fleet {
+    font-size: 15px;
+  }
+
   .routeLine,
-  .fleetRow,
-  .returnLine,
-  .badge {
-    grid-column: 1;
-    grid-row: auto;
-    justify-self: start;
+  .returnLine {
+    text-align: right;
   }
 
   .returnLine {
-    text-align: right;
-    white-space: normal;
+    padding-bottom: 16px;
   }
 
   .cardFooter {
-    flex-direction: column;
-    align-items: flex-start;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    direction: rtl;
+    gap: 32px;
+    padding-top: 16px;
+  }
+
+  .footerCol {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .footerCol:last-child {
+    border-left: none;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .toursPanel {
+    gap: 12px;
+  }
+
+  .tourCard {
+    padding: 14px 16px;
+    border-radius: 10px;
+  }
+
+  .cardHeader {
+    column-gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .badge {
+    font-size: 11px;
+    padding: 3px 10px;
+  }
+
+  .tourName {
+    font-size: 13px;
+  }
+
+  .fleet {
+    font-size: 12px;
+  }
+
+  .routeLine,
+  .returnLine {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+
+  .returnLine {
+    padding-bottom: 12px;
+  }
+
+  .cardFooter {
+    padding-top: 12px;
     gap: 8px;
   }
 
-  .paidAmount {
-    white-space: normal;
+  .footerCol:last-child {
+    padding-left: 8px;
+  }
+
+  .tourNumberLabel,
+  .paidLabel {
+    font-size: 11px;
+  }
+
+  .tourNumberValue,
+  .paidValue {
+    font-size: 12px;
   }
 }
